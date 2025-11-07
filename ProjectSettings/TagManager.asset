@@ -1,0 +1,77 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 2
+  tags:
+  - player
+  - enemy
+  - boss
+  - checkpoint
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - player
+  - Water
+  - UI
+  - ground
+  - box
+  - enemy
+  - background
+  - wall
+  - ball
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: background
+    uniqueID: 2803891243
+    locked: 0
+  - name: ground1
+    uniqueID: 1109050191
+    locked: 0
+  - name: ground2
+    uniqueID: 2727468637
+    locked: 0
+  - name: ground3
+    uniqueID: 2810622477
+    locked: 0
+  - name: ground4
+    uniqueID: 540294835
+    locked: 0
+  - name: ground
+    uniqueID: 1897399619
+    locked: 0
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: door1
+    uniqueID: 3722273417
+    locked: 0
+  - name: door2
+    uniqueID: 599926615
+    locked: 0
+  - name: player
+    uniqueID: 3940900561
+    locked: 0
+  - name: enemy
+    uniqueID: 3395715447
+    locked: 0

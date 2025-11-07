@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/menu.unity
+    guid: 02be1620015cff44c9a0174133ccbc1d
+  - enabled: 1
+    path: Assets/Scenes/help.unity
+    guid: b7f7b2ff59b63d44cac663d6c419df43
+  - enabled: 1
+    path: Assets/Scenes/EMILY.unity
+    guid: 2cda990e2423bbf4892e6590ba056729
+  - enabled: 1
+    path: Assets/Scenes/KNIGHT.unity
+    guid: c6457cce800a62441b3d995fd7d3abf4
+  - enabled: 1
+    path: Assets/Scenes/Musketeer.unity
+    guid: b43183ae0d3ca774e97a899ef1641f46
+  - enabled: 1
+    path: Assets/Scenes/SLECENT.unity
+    guid: 50e784f2ae148d9468afea1161aa3bc9
+  - enabled: 1
+    path: Assets/Scenes/help 1.unity
+    guid: 1110b6a98039de64c9a2e277cbfb017d
+  m_configObjects: {}
